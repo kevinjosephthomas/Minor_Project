@@ -1,0 +1,29 @@
+# Model and pickle files
+*.pkl
+*.joblib
+
+# Excel files
+*.xlsx
+
+# Large data files
+*.csv
+*.xlsx
+
+# Environment files
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
