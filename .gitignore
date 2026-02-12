@@ -1,13 +1,8 @@
-# Model and pickle files
-*.pkl
-*.joblib
-
 # Excel files
 *.xlsx
 
 # Large data files
 *.csv
-*.xlsx
 
 # Environment files
 .env
